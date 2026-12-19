@@ -8,4 +8,4 @@ SELECT    id,
 FROM      clientes
 ```
 
-CONTROLE fora do bloco com    espacos.   
+CONTROLE fora do bloco com espacos.
