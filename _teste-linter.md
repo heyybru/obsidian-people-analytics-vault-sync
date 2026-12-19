@@ -1,12 +1,9 @@
-#titulo sem espaco
+#    Título    com    espaços
 
-*item com asterisco
-+item com mais
--item com menos
+*item asterisco
++item mais
+-item menos
+
 
 
 Texto    com    espaços    demais.
-
-|a|b|
-|---|---|
-|1|2|
